@@ -1,9 +1,3 @@
-Certainly! Let's adjust the hardware pricing to include a margin based on the updated costs. We will use a 30% margin for the hardware costs.
-
-### Revised Hardware Costs with Margin
-- **IP Camera**: ₹5,000 (cost) + 30% margin = ₹6,500
-- **Media Server**: ₹7,500 (cost) + 30% margin = ₹9,750
-
 ### Service Packages
 
 #### 1. Basic Package
